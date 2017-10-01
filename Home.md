@@ -16,6 +16,10 @@
 ### 第2章 GpuMatを活用しよう
 ### 第3章 IPPICVを活用しよう
 
+## サンプルコード
+書籍に掲載しているサンプルコードは以下のリポジトリから入手できます．
+<https://github.com/atinfinity/techbookfest03-opencv>
+
 ## Contact
 質問等ありましたら，  
 ![Contact](http://atinfinity.info/img/mail.png "Contact")  
