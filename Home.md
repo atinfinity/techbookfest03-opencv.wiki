@@ -15,3 +15,8 @@
 ### 第1章 OpenCV 3.3 新機能紹介
 ### 第2章 GpuMatを活用しよう
 ### 第3章 IPPICVを活用しよう
+
+## Contact
+質問等ありましたら，  
+![Contact](http://atinfinity.info/img/mail.png "Contact")  
+までメールにてご連絡ください．
