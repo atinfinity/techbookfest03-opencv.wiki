@@ -3,6 +3,11 @@
 このページは，[技術書典3](https://techbookfest.org/event/tbf03)で頒布する『はじめてじゃないOpenCV』の書籍ページです．
 
 ## 書籍情報
+<table>
+<tr align="center">
+<td><img src="https://github.com/atinfinity/techbookfest03-opencv/wiki/images/front_cover.png" width="320px"></td>
+</tr>
+</table>
 
 | 項目       | 情報                   |
 |:-----------|:-----------------------|
